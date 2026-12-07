@@ -115,5 +115,13 @@ const HAMIEN_RESOURCES = [
     link: "https://www.bankofengland.co.uk/museum/whats-on/the-future-of-money/the-future-of-money-maths-resources-for-schools",
     type: "classroom",
     tags: [" classroom resources", " museums", " money", " compound measures", " units of measurement", " problem solving", " probability", " data collection", " charts & graphs", " prime numbers", " divisibility", " sampling methods", " percentages", " 3D shapes", " arithmetic", " decimals", " sequences", " patterns", " inverse operations"]
+  },
+  {
+    title: "Mathistory: Every Formula Was Once a Question",
+    description: "An interactive collection of historical stories exploring the human problems and ideas behind modern mathematical formulas—covering proofs, logarithms, probability, logic, functions, and non-Euclidean geometry. Available in English, Czech, and German.",
+    link: "https://mathistory.com/",
+    type: "websites",
+    tags: ["websites", "interactive", "storytelling", "proofs", "logarithms", "probability", "logic", "functions", "geometry", "multilingual", "history of mathematics"]
   }
+
 ];
