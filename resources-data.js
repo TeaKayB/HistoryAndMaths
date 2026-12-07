@@ -118,7 +118,7 @@ const HAMIEN_RESOURCES = [
   },
   {
     title: "Mathistory: Every Formula Was Once a Question",
-    description: "An interactive collection of historical stories exploring the human problems and ideas behind modern mathematical formulas—covering proofs, logarithms, probability, logic, functions, and non-Euclidean geometry. Available in English, Czech, and German.",
+    description: "An interactive collection of historical stories exploring the human problems and ideas behind modern mathematical ideas: covering proofs, logarithms, probability, logic, functions, and non-Euclidean geometry. Available in English, Czech, and German.",
     link: "https://mathistory.com/",
     type: "websites",
     tags: ["websites", "interactive", "storytelling", "proofs", "logarithms", "probability", "logic", "functions", "geometry", "multilingual", "history of mathematics"]
